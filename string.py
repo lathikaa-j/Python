@@ -1,0 +1,5 @@
+s = input("Enter a string ")
+str = s.split()
+print(str)
+b= ",".join(str)
+print(b)
